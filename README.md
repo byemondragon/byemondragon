@@ -5,7 +5,6 @@ $ whoami
 edson_pintado — Systems Administrator | Security+ & SSCP Certified
 $ status
 [ACTIVE] Transitioning into Cybersecurity Operations
-[IN_PROGRESS] ISC2 SSCP — exam scheduled July 2026
 ```
 
 I secure IT infrastructure across **200+ client environments** at an MSP including patching, hardening, monitoring, and responding to threats before they become incidents. Now I'm pointing that same discipline at a dedicated security career.
