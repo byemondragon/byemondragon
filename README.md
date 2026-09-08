@@ -25,7 +25,7 @@ Moving from Systems Administration into **Security Operations** including incide
 |---|---|
 | **Incident Response** | Triaged endpoint, auth & backup security alerts across 200+ client environments |
 | **Vulnerability Management** | Patch compliance & remediation across multi-client MSP infrastructure |
-| **Identity & Access** | MFA administration, Active Directory, Microsoft Entra ID |
+| **Identity & Access** | MFA administration (Duo), Active Directory, Microsoft Entra ID |
 | **Automation** | PowerShell scripting, NinjaOne orchestration — currently porting tools to Python |
 | **Log Analysis** | ELK Stack (lab environment) |
 
