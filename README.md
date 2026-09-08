@@ -63,7 +63,8 @@ Moving from Systems Administration into **Security Operations** including incide
 - ✅ ET80 – Sophos Firewall v21.0 Engineer
 - ✅ Managing AI Security Risks with ISO 27001
 - ✅ Cloud Tech Associate – Advanced Security
-- 🔄 ISC2 SSCP — **in progress**, exam July 2026
+- ✅ ISC2 SSCP
+- 🔄 SC-200 — **in progress**, exam November 2026
 
 ---
 
