@@ -2,14 +2,14 @@
 
 ```
 $ whoami
-edson_pintado — Systems Administrator | Security+ & SSCP Certified
+edson_mondragon — Systems Administrator | Security+ & SSCP Certified
 $ status
 [ACTIVE] Transitioning into Cybersecurity Operations
 ```
 
 I secure IT infrastructure across **200+ client environments** at an MSP including patching, hardening, monitoring, and responding to threats before they become incidents. Now I'm pointing that same discipline at a dedicated security career.
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0072b1?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/edson-pintado)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0072b1?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/edson-mondragon)
 
 ---
 
@@ -64,13 +64,12 @@ Moving from Systems Administration into **Security Operations** including incide
 - ✅ Managing AI Security Risks with ISO 27001
 - ✅ Cloud Tech Associate – Advanced Security
 - ✅ ISC2 SSCP
-- 🔄 SC-200 — **in progress**, exam November 2026
 
 ---
 
 ## 🖥️ `projects/`
 
-- 🔧 [**Acronis Backup Security Framework**](https://github.com/byepintado/acronis-backup-security-framework) — 5-script PowerShell/NinjaOne framework enforcing least privilege on backup infrastructure across a multi-client MSP fleet.
+- 🔧 [**Acronis Backup Security Framework**](https://github.com/byemondragon/acronis-backup-security-framework) — 5-script PowerShell/NinjaOne framework enforcing least privilege on backup infrastructure across a multi-client MSP fleet.
 
 ---
 
